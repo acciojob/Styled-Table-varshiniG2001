@@ -1,1 +1,27 @@
 /* your code */
+table{
+	width: 100%
+	border-collapse: collapse;
+	font-family: Arial, sans-serif;
+	box-shadow: 0 4px 8px rgba(0,0,0,0,1);
+}
+thead{
+	background-color: blueviolet;
+	color: floralwhite;
+	
+}
+th,td {
+	border: 1px solid #ddd;
+	padding: 12px;
+	text-align: center;
+		
+	
+}
+tbody tr:nth-child(even){
+	background-color: whitesmoke;
+	
+	
+}
+tbody tr:hover{
+	background-color: cyan;
+}
